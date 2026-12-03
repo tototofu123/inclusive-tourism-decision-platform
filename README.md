@@ -35,3 +35,11 @@ llama-server.exe -m Qwythos-9B-Claude-Mythos-5-1M-Q4_K_M.gguf --port 8081 -ngl 9
 5. Arrival HKIA 12pm from Malaysia, departure 5pm to Singapore
 6. "where can I see full itinerary?" → Use Itinerary button pins plan
 7. Map shows 482 spots with numeric labels, filterable by date
+
+---
+
+Lai Man To, AI engineer, Hong Kong. HKUST Computer Engineering and AI, graduating spring 2027.
+
+- Portfolio: https://tototofu.com
+- Portfolio: https://lai.codes
+- Projects hub: https://tototofu123.github.io/
